@@ -22,6 +22,9 @@ The SiON uses Music Macro Language (MML) as a musical score data. The MML is a s
 
 [MMLs of various great musics](https://github.com/keim/SiONMML/tree/master/mmltalks).
 
+[v.0.6.2~ supports Standard MIDI File](http://keim-at-si.blogspot.jp/2012/08/sion-v065-is-available-now.html)
+
+
 ## Effector Part
 
 The SiON includes many sound effectors like reverb, chorus, delay, wave shaper, 3band equalizer, compressor, various filters, speaker simulator and so on. These effectors can be controled from ActionScript or MML. Please see the discriptions in the MML reference manual.
