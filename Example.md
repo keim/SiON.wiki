@@ -45,9 +45,8 @@ Explosion sound effect by SiON.
 ![Explosion Rendering](http://wonderfl.net/images/capture/7/71/7139/71392303d34b641ce53a4768c89007ebe31181c5_100.jpg)
 ***
 ###[Puppyish Pentatonicism](http://wonderfl.net/c/toV4)
-SiON demonstration with physical engine (QuickBox2D). The gravity makes   
+SiON demonstration with physical engine (QuickBox2D). The gravity makes music (the hit sound is on the beat).  
 ![Puppyish Pentatonicism](http://wonderfl.net/images/capture/c/ce/ce10/ce10335ea45949194f7b26b2a7906faf1860037d_100.jpg)
-music (the hit sound is on the beat).
 ***
 ###[The simplest sample for SiON v0.60's SoundObject](http://wonderfl.net/c/rvZi)
 The new feature of SiON version 0.6 "SoundObject" sample.  
